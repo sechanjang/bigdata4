@@ -1,0 +1,172 @@
+{
+  "dataset": "MovieLens 1M (ratings.dat)",
+  "records": 1000209,
+  "baseline": {
+    "time_sec": 0.3829346040000132,
+    "throughput_rps": 2611957.7326053446
+  },
+  "ground_truth": {
+    "records": 1000209,
+    "time_sec": 1.195642663000001,
+    "throughput_rps": 836545.0907300045,
+    "structure_bytes": {
+      "pairs_set_bytes": 142653540,
+      "movie_counts_bytes": 285012,
+      "user_counts_bytes": 497280
+    },
+    "traced_peak_bytes_200k": 29563506,
+    "distinct_pairs": 1000209,
+    "distinct_movies": 3706,
+    "distinct_users": 6040,
+    "rating_distribution": {
+      "1": 0.05616226208722377,
+      "2": 0.1075345252842156,
+      "3": 0.2611424212339621,
+      "4": 0.34889808030121705,
+      "5": 0.22626271109338147
+    }
+  },
+  "bloom": {
+    "params": {
+      "m": 9585059,
+      "k": 7,
+      "n": 1000209,
+      "bytes": 1198133
+    },
+    "insert_time_sec": 3.048943931999986,
+    "insert_throughput_rps": 328050.9652874799,
+    "query_time_sec": 0.2783121960000017,
+    "query_throughput_rps": 718617.4478677851,
+    "memory_bytes": 1198133,
+    "false_negatives": 0,
+    "present_queries": 200000,
+    "absent_queries": 200000,
+    "false_positives": 2024,
+    "fpr_measured": 0.01012,
+    "fpr_theoretical": 0.0100491893503423,
+    "fpr_from_fill": 0.010021196804653036,
+    "fill_ratio": 0.5181041660776423,
+    "bits_per_element": 9.583056141266475
+  },
+  "cms": {
+    "items": 3706,
+    "underestimates": 0,
+    "exact_hits": 2183,
+    "abs_err_mean": 35.05747436589315,
+    "abs_err_median": 0.0,
+    "abs_err_max": 817,
+    "rel_err_mean": 2.2231855833645557,
+    "rel_err_median": 0.0,
+    "rel_err_p95": 5.6,
+    "rel_err_max": 404.0,
+    "rel_err_head10pct_mean": 0.026754621587049634,
+    "rel_err_tail10pct_mean": 16.868783783783783,
+    "top20_overlap": 19,
+    "top20_rank_identical": false,
+    "error_bound_eN": 1327.56345183652,
+    "params": {
+      "width": 2048,
+      "depth": 5,
+      "conservative": false,
+      "bytes": 40960
+    },
+    "insert_time_sec": 2.4010228920000145,
+    "insert_throughput_rps": 416576.20313933847,
+    "memory_bytes": 40960,
+    "exact_dict_bytes": 285012
+  },
+  "cms_conservative": {
+    "items": 3706,
+    "underestimates": 0,
+    "exact_hits": 2967,
+    "abs_err_mean": 11.14624932541824,
+    "abs_err_median": 0.0,
+    "abs_err_max": 546,
+    "rel_err_mean": 1.7584019289454906,
+    "rel_err_median": 0.0,
+    "rel_err_p95": 4.0,
+    "rel_err_max": 324.0,
+    "rel_err_head10pct_mean": 1.3118329214469054e-05,
+    "rel_err_tail10pct_mean": 14.48029601029601,
+    "top20_overlap": 20,
+    "top20_rank_identical": true,
+    "error_bound_eN": 1327.56345183652,
+    "params": {
+      "width": 2048,
+      "depth": 5,
+      "conservative": true,
+      "bytes": 40960
+    },
+    "insert_time_sec": 2.779363241999988,
+    "insert_throughput_rps": 359869.83812891785,
+    "memory_bytes": 40960,
+    "exact_dict_bytes": 285012
+  },
+  "hll": {
+    "params": {
+      "p": 14,
+      "m": 16384,
+      "bytes": 16384
+    },
+    "insert_time_sec": 1.3715887609999982,
+    "insert_throughput_rps": 729233.8844120941,
+    "memory_bytes": 16384,
+    "exact_distinct_pairs": 1000209,
+    "estimate_pairs": 995300.5750553923,
+    "rel_error_pairs": -0.004907399298154343,
+    "std_error_theoretical": 0.008125,
+    "exact_set_bytes": 142653540,
+    "movies_exact": 3706,
+    "movies_estimate": 3720.10927120951,
+    "movies_rel_error": 0.003807142798032946,
+    "users_exact": 6040,
+    "users_estimate": 6027.358552455642,
+    "users_rel_error": -0.0020929548914500025,
+    "pcsa": {
+      "params": {
+        "num_maps": 1024,
+        "bytes": 8192
+      },
+      "estimate": 1018771.2891455999,
+      "rel_error": 0.01855841043781843,
+      "insert_time_sec": 1.4952581819999864,
+      "memory_bytes": 8192
+    }
+  },
+  "reservoir_R": {
+    "params": {
+      "k": 10000,
+      "algorithm": "R",
+      "trials": 10
+    },
+    "memory_bytes_payload": 160000,
+    "insert_time_sec_mean": 0.847060857200006,
+    "insert_throughput_rps": 1180799.4567311625,
+    "tvd_mean": 0.006289439457153451,
+    "tvd_max": 0.010797236377597073,
+    "tvd_stdev": 0.0027450755620675588,
+    "mean_rating_exact": 3.581564453029317,
+    "mean_rating_abs_err_mean": 0.00480289060586343,
+    "mean_rating_err_stdev": 0.005811530683812101,
+    "distinct_movies_in_sample_mean": 2290.4,
+    "distinct_movies_exact": 3706
+  },
+  "reservoir_L": {
+    "params": {
+      "k": 10000,
+      "algorithm": "L",
+      "trials": 10
+    },
+    "memory_bytes_payload": 160000,
+    "insert_time_sec_mean": 0.5299599396999952,
+    "insert_throughput_rps": 1887329.447139359,
+    "tvd_mean": 0.008108055406420057,
+    "tvd_max": 0.011140501535179148,
+    "tvd_stdev": 0.002261648801680026,
+    "mean_rating_exact": 3.581564453029317,
+    "mean_rating_abs_err_mean": 0.007891328182409873,
+    "mean_rating_err_stdev": 0.00952471055261589,
+    "distinct_movies_in_sample_mean": 2272.8,
+    "distinct_movies_exact": 3706
+  }
+}

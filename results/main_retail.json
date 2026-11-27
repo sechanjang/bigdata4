@@ -1,0 +1,107 @@
+{
+  "dataset": "Online Retail (UCI)",
+  "ground_truth": {
+    "records": 541909,
+    "time_sec": 0.8913523209999994,
+    "throughput_rps": 607962.7406949899,
+    "distinct_invoices": 25900,
+    "distinct_stock": 4070,
+    "distinct_pairs": 271425,
+    "invoices_set_bytes": 3318507,
+    "stock_counts_bytes": 316727,
+    "pair_counts_bytes": 50497895
+  },
+  "bloom": {
+    "params": {
+      "m": 2601625,
+      "k": 7,
+      "n": 541909,
+      "bytes": 325204
+    },
+    "insert_time_sec": 1.5487647039999501,
+    "insert_throughput_rps": 349897.5658474313,
+    "memory_bytes": 325204,
+    "exact_set_bytes": 50497895,
+    "false_negatives": 0,
+    "false_positives": 988,
+    "absent_queries": 100000,
+    "insertions": 541909,
+    "distinct_keys": 271425,
+    "fpr_measured": 0.00988,
+    "fpr_theoretical": 0.010039207940473407,
+    "fill_ratio": 0.5178851679238937
+  },
+  "cms_stock": {
+    "params": {
+      "width": 2048,
+      "depth": 5,
+      "conservative": false,
+      "bytes": 40960
+    },
+    "items": 4070,
+    "underestimates": 0,
+    "exact_hits": 2087,
+    "rel_err_mean": 2.7472142412066063,
+    "rel_err_median": 0.0,
+    "rel_err_max": 378.0,
+    "rel_err_head10pct_mean": 0.04016363858107729,
+    "rel_err_tail10pct_mean": 19.07985257985258,
+    "top20_overlap": 18,
+    "memory_bytes": 40960,
+    "insert_time_sec": 1.4204195270000355,
+    "exact_dict_bytes": 316727
+  },
+  "cms_pair": {
+    "params": {
+      "width": 2048,
+      "depth": 5,
+      "conservative": false,
+      "bytes": 40960
+    },
+    "items": 271425,
+    "underestimates": 0,
+    "exact_hits": 0,
+    "rel_err_mean": 161.55957630878922,
+    "rel_err_median": 181.0,
+    "rel_err_max": 667.0,
+    "rel_err_head10pct_mean": 44.56870040084673,
+    "rel_err_tail10pct_mean": 192.8009726622946,
+    "top20_overlap": 16,
+    "memory_bytes": 40960,
+    "exact_dict_bytes": 50497895
+  },
+  "cms_pair_wide": {
+    "params": {
+      "width": 65536,
+      "depth": 5,
+      "conservative": false,
+      "bytes": 1310720
+    },
+    "items": 271425,
+    "underestimates": 0,
+    "exact_hits": 20984,
+    "rel_err_mean": 2.0689515575249158,
+    "rel_err_median": 2.0,
+    "rel_err_max": 61.0,
+    "rel_err_head10pct_mean": 0.5725938828335005,
+    "rel_err_tail10pct_mean": 2.4788888070149584,
+    "top20_overlap": 20,
+    "memory_bytes": 1310720,
+    "exact_dict_bytes": 50497895
+  },
+  "hll_invoices": {
+    "params": {
+      "p": 14,
+      "m": 16384,
+      "bytes": 16384
+    },
+    "insert_time_sec": 0.8181223179999506,
+    "insert_throughput_rps": 662381.3922162587,
+    "memory_bytes": 16384,
+    "exact": 25900,
+    "estimate": 25730.631437160737,
+    "rel_error": -0.006539326750550702,
+    "std_error_theoretical": 0.008125,
+    "exact_set_bytes": 3318507
+  }
+}
